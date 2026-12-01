@@ -1,0 +1,63 @@
+name: Problem report
+description: Something on a demo is broken, wrong or confusing.
+title: "[demo] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping. Tip: the **Report** button on any demo page fills most of this in for you.
+        Please replace `demo` in the title with the demo's short name, e.g. `[microduck]`.
+  - type: dropdown
+    id: demo
+    attributes:
+      label: Demo
+      options:
+        - MicroDuck (microduck)
+        - reBot B601 arm (b601)
+        - TABBY EVO chassis (ev)
+        - Unitree G1 (g1)
+        - 8-GPU rack server (hgx)
+        - One Scalable Unit (scalable-unit)
+        - Vision inspection cell (inspection)
+        - Leopard drone frame (leopard)
+        - Desktop AI workstation (personal-ai-computer)
+        - Mojave Sphinx rocket (sphinx)
+        - Homepage
+        - Other / several
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of problem?
+      options:
+        - 3D model looks wrong
+        - Label or text is wrong
+        - Layout or display problem
+        - Slow, frozen or won't load
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you see, and what did you expect? Steps to reproduce help.
+    validations:
+      required: true
+  - type: input
+    id: part
+    attributes:
+      label: Part (optional)
+      description: The part you had selected, if any.
+  - type: input
+    id: env
+    attributes:
+      label: Browser and device (optional)
+      placeholder: e.g. Chrome 131 on Windows, 1440×900
+  - type: textarea
+    id: shots
+    attributes:
+      label: Screenshots (optional)
+      description: Paste or drag images here.

@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Comments and questions
+    url: https://github.com/a1947z/openall-feedback/discussions
+    about: Talk about a demo, ask how something works, or share what you built.
+  - name: openall.app
+    url: https://openall.app
+    about: Open the demos.

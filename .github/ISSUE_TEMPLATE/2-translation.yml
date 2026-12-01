@@ -1,0 +1,53 @@
+name: Translation
+description: Wording that is wrong, unclear or doesn't sound natural.
+title: "[translation] "
+labels: [documentation]
+body:
+  - type: dropdown
+    id: lang
+    attributes:
+      label: Language
+      options:
+        - English
+        - Français
+        - Español
+        - Português
+        - Polski
+        - 日本語
+        - 한국어
+        - Tiếng Việt
+        - 中文
+    validations:
+      required: true
+  - type: dropdown
+    id: demo
+    attributes:
+      label: Where?
+      options:
+        - MicroDuck (microduck)
+        - reBot B601 arm (b601)
+        - TABBY EVO chassis (ev)
+        - Unitree G1 (g1)
+        - 8-GPU rack server (hgx)
+        - One Scalable Unit (scalable-unit)
+        - Vision inspection cell (inspection)
+        - Leopard drone frame (leopard)
+        - Desktop AI workstation (personal-ai-computer)
+        - Mojave Sphinx rocket (sphinx)
+        - Homepage
+        - Other / several
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: Current text
+    validations:
+      required: true
+  - type: textarea
+    id: better
+    attributes:
+      label: Suggested text
+      description: What a native speaker would write, and why if it isn't obvious.
+    validations:
+      required: true

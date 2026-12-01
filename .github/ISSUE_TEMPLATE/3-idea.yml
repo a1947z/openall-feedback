@@ -1,0 +1,17 @@
+name: Idea
+description: Suggest a new demo, a feature or an improvement.
+title: "[idea] "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What would you like to see, and why would it help you?
+    validations:
+      required: true
+  - type: textarea
+    id: refs
+    attributes:
+      label: Links or references (optional)
+      description: For a new demo, links to the hardware, CAD files or docs (and their licence) help a lot.
